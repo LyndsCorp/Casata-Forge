@@ -6,6 +6,9 @@
   "dnf": [],
   "pip": [],
   "casata": [],
+  "size": "184,5 KiB",
+  "description": "Zen Browser, un navegador basado en Firefox con pestañas verticales, workspaces y enfocado en privacidad. Alternativa moderna a Firefox.",
+  "usage": "Ejecuta Zen Browser desde el menú de aplicaciones, en la sección de internet.",
   
   "external_metadata": true,
   "release": {
